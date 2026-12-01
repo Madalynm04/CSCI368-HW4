@@ -1,4 +1,4 @@
-#
+#!/usr/bin/env python3
 # A bank (server) in Python - CSCI 368
 # Adapted from Ivan Velichko's TCP Sockets Tutorial
 # Any/all of this code can be 

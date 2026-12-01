@@ -1,4 +1,4 @@
-#
+#!/usr/bin/env python3
 # An ATM (client) in Python - CSCI 368
 #
 #

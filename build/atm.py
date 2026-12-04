@@ -224,10 +224,10 @@ def main():
     	sys.exit(63)
     if args.n is not None:
     	if response == "success":
-    		print('{"account":"' + args.a + '","initial_balance":' + cents_string(amount) + '}',flush=True)
-    		with open(args.c, "x") as card_file:
+			with open(args.c, "x") as card_file:
     			card_file.write(card)
-    	if response == "fail":
+    		print('{"account":"' + args.a + '","initial_balance":' + cents_string(amount) + '}',flush=True)
+    	elif response == "fail":
     		#print("account already exists")
     		sys.exit(255)
     	else:
